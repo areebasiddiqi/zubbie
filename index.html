@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zubbie - Crypto Meme Coin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-mascot"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Section Navigation Dots -->
+    <div class="section-nav">
+        <div class="nav-dot active" data-section="Home" data-target="home"></div>
+        <div class="nav-dot" data-section="Features" data-target="features"></div>
+        <div class="nav-dot" data-section="About" data-target="about"></div>
+        <div class="nav-dot" data-section="Tokenomics" data-target="tokenomics"></div>
+        <div class="nav-dot" data-section="Contact" data-target="footer"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Zubbie</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#tokenomics" class="nav-link">Tokenomics</a></li>
+                <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-secondary">Connect Wallet</button>
+                <button class="btn-primary">Buy $ZUBBIE</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="forest-elements">
+                <div class="mushroom mushroom-1"></div>
+                <div class="mushroom mushroom-2"></div>
+                <div class="mushroom mushroom-3"></div>
+                <div class="vine vine-1"></div>
+                <div class="vine vine-2"></div>
+                <div class="vine vine-3"></div>
+                <div class="floating-particles"></div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Welcome to<br><span class="brand-name">Zubbie</span></h1>
+                <p>The most adorable meme coin in the crypto forest</p>
+            </div>
+            
+            <div class="mascot-container">
+                <div class="mascot">
+                    <div class="mascot-glow"></div>
+                    <div class="mascot-body">
+                        <div class="mascot-ears">
+                            <div class="ear left-ear"></div>
+                            <div class="ear right-ear"></div>
+                        </div>
+                        <div class="mascot-face">
+                            <div class="eye left-eye"></div>
+                            <div class="eye right-eye"></div>
+                            <div class="nose"></div>
+                            <div class="mouth"></div>
+                        </div>
+                        <div class="mascot-paws">
+                            <div class="paw left-paw"></div>
+                            <div class="paw right-paw"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features section-transition">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card card-1">
+                    <div class="card-icon">🌱</div>
+                    <h3>Yume to</h3>
+                    <p>Innovative decentralized ecosystem built for the community, creating sustainable growth through organic development.</p>
+                    <button class="feature-btn">Learn More</button>
+                </div>
+                
+                <div class="feature-card card-2">
+                    <div class="card-icon">🌸</div>
+                    <h3>Full wide</h3>
+                    <p>Comprehensive tokenomics designed for long-term value creation with deflationary mechanisms and holder rewards.</p>
+                    <button class="feature-btn">Explore</button>
+                </div>
+                
+                <div class="feature-card card-3">
+                    <div class="card-icon">🍄</div>
+                    <h3>Community</h3>
+                    <p>Join our thriving ecosystem of Zubbie holders and participate in governance decisions that shape our future.</p>
+                    <button class="feature-btn">Join Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-transition">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Zubbie</h2>
+                    <p>Born in the mystical crypto forest, Zubbie represents the perfect blend of cuteness and cutting-edge blockchain technology. Our adorable mascot leads a revolution in meme coin culture, bringing joy and prosperity to holders worldwide.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>10M+</h3>
+                            <p>Total Supply</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5K+</h3>
+                            <p>Holders</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Community Owned</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="floating-zubbie"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section id="tokenomics" class="tokenomics section-transition">
+        <div class="container">
+            <h2>Tokenomics</h2>
+            <div class="tokenomics-chart">
+                <div class="chart-container">
+                    <div class="pie-chart">
+                        <div class="slice slice-1" data-percentage="40"></div>
+                        <div class="slice slice-2" data-percentage="30"></div>
+                        <div class="slice slice-3" data-percentage="20"></div>
+                        <div class="slice slice-4" data-percentage="10"></div>
+                    </div>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item">
+                        <span class="color-dot dot-1"></span>
+                        <span>Community Pool (40%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-dot dot-2"></span>
+                        <span>Liquidity (30%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-dot dot-3"></span>
+                        <span>Development (20%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="color-dot dot-4"></span>
+                        <span>Marketing (10%)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Zubbie</h3>
+                    <p>The cutest meme coin in the crypto forest</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Community</h4>
+                        <a href="#">Telegram</a>
+                        <a href="#">Discord</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="#">Whitepaper</a>
+                        <a href="#">Audit</a>
+                        <a href="#">Contract</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zubbie. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
